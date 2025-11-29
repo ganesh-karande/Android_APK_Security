@@ -1,0 +1,13 @@
+API_KEY = "f977a399b6f334db3044c8db75555c1482483d113b6c3b8bd33bb0e52d73b766"
+
+streamlit==1.33.0
+fpdf==1.7.2
+androguard==3.4.0
+matplotlib==3.8.3
+seaborn==0.13.2
+numpy==1.26.4
+pandas==2.2.0
+scikit-learn==1.4.1.post1
+joblib==1.3.2
+requests==2.31.0
+openpyxl==3.1.2
